@@ -1,4 +1,4 @@
-# P2P Encrypted messenger *(well, as planned)*
+# P2P E2EE Messenger *(well, as planned)*
 ## Features
  - P2P + En:cryption
  - FIles, media, and so on
@@ -10,3 +10,11 @@
    - Work without network, like bluetooth or smth
    - Local AI
      - deepseek-r1:1.5b or smth like this
+
+## How Accounts would be working
+How I planning, that gonna be ssh-like thing, with private/public keys
+Unique account ID would generate from Ed25519private/public key
+
+
+---
+<sub>*also, .pyw files - custom modules, feel free to use those! **BUT** remember, whole thing distributed under GNU GPL v3.0*</sub>
