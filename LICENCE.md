@@ -1,0 +1,1 @@
+Planned to distribute under the GNU GPL v3.0 licence.

@@ -1,0 +1,79 @@
++-----------------------------------------------------[Scope TUI]-----------------------------------------------------------+ // tab to navigate through tabs or ALT+<key>
+| Javax8                                                                           [_Menu] [_Settings] [_Contacts] [_About] |
++-(last seen recently)------------------------------------------------------------------------------------------------------+ // "recently" can be replaced with the HH:MM, or DD.MM HH:MM
+|                                                                                                           30.10.2026 <  A | // dates with gray background
+| 11:36 > wsup                                                                                                            | |
+| 11:37 > this is a reeeeeeeeeeeeeeeeeeeeeaaaaaaaaaaaaaaaaaalllllllllllllllllllllyyyyyyyyyyyyyyyyyyyyyy rrrrrrreeeeeaaaa  | |
+|         llyyyyyyy long text for example of messages                                                                     | |
+| 12:02 > wanna go to the park tommorow btw??                                                                             | | // gray background scroll bar (the A|=V thing)
+|       > if so text me pls                                                                                               | |
+|                                                                                                           31.10.2026 <  | |
+| 13:44 > haii                                                                                                            | |
+|       > how are you?                                                                                                    | |
+|       > text me back asap pls                                                                                           | |
+| 13:56 > are you very busy rn??                                                                                          | |
+| 13:58 > helloooo????                                                                                                    | |
+| 14:06 < what?                                                                                                           | |
+| 14:07 < what do you want from me?                                                                                       | |
+| 15:01 > nothing                                                                                                         | |
+| 15:02 > just wanted to annoy you >:3                                                                                    | |
+| 15:16 > look at this veryyyy cute cat i found on the street!                                                            | |
+|         [image.jpg | 352,8 KB]                                                                                          | | // background text of all files, URLs and mentions (even in typing bar) are highlighted with gray background and black text
+|       < that cat is really cute, you made my day!                                                                       | |
+| 15:17 < also here's the homework, why you don't do it on your own????                                                   | |
+|         [Homework1.docx | 987,3 KB]                                                                                     = | // that "=" would be white text with white background
+|         [Homework2.docx | 734,8 KB] (V)                                                                                 | | // the (V) represents download button, with gray background
+| 15:18 > tysm                                                                                                        (!) V | // the (!) thing has the same colors with unread
++-[_View profile]-[Add m_Edia]-[Men_Tion]-[Add _Link]-----------------------------------------------------------------------+
+| Hey! Wanna go to the restaurant tommorow?? [Mike] wanna be with us, here restaurant menu [http://examplerestaurant.net/me |
+| nu]                                                                                                                       |
++---------------------------------------------------------------------------------------------------------------------------+
+
++-----------Contacts-----------+ // width not fixed, height must be <=12 lines
+| =>Javax8                 onl | // selected chat with gray background, swaps back to foreground color
+| ! Zerd1n            (9+) onl | // unread chat's name dark red background and black text
+| ! John Doe           (7) off |
+| - John Smith             onl |
+| - Erika Mustermann       off | // names are random
+| - Ivanov Ivan Ivanovi... onl |
+|   ...                        |
++------------------------------+
+
++-------------Java-------------+
+| last seen:          recently | // the same thing with "recently"
+| total media:               6 | // media like files, images, etc
+| total messages            28 | // messages, not media
+| Note:                        |
+| fwend :3                     | // editable note
+|                              |
+| [_Edit note]                 |
+| [_View media]          [_OK] |
++------------------------------+
+
++-----------Settings-----------+
+| Manage _Paths          [...] |
+| Privacy _Settings      [...] |
+| _Contacts Settings     [...] |
+|                        [...] |
+|                        [...] |
+| [_OK]                        |
++------------------------------+
+
++-------Add Media-------+ // idk how to represent file select dialog with ascii
+| C:                    |
+| \Windows              |
+| \Users                |
+|  \java                |
+|   \Desktop            |
+|    \Homework3.docx    |
++-----------------------+
+
++---------About---------+
+| Scope-TUI      v0.0.1 | // can't type ™ or © cuz not copyrighted in any way :sob:
+| developed by:         |
+| - Javax8     @Java_v8 | // telegram contacts
+| - Zerd1n      @Zerd1n |
+| Thx for testing:      |
+| - Zerd1n      @Zerd1n |
+| - Mario  @Mariotransl |
++-----------------------+
