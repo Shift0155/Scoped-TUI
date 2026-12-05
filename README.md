@@ -1,6 +1,6 @@
 # P2P E2EE Messenger *(well, as planned)*
 ## Features
- - P2P + En:cryption
+ - P2P + Encryption
  - FIles, media, and so on
  - Contacts
  - Account doesn't attached to email and phone, just 2 files, all local
